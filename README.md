@@ -1,3 +1,8 @@
+<!-- flight-log-visuals:start -->
+<p align="center"><img src="docs/flight-log/flight-log-motion.gif" width="720" alt="Fake News Detection Extension — Flight-Log project identity" /></p>
+<p align="center"><img src="docs/flight-log/flight-log-workflow.gif" width="720" alt="Documented workflow: Read article → Classify text → Show estimate" /></p>
+<!-- flight-log-visuals:end -->
+
 # Fake News Detector Extension – Project Overview
 
 This project is a complete Fake News Detection system featuring:
